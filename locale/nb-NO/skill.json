@@ -1,0 +1,16 @@
+{
+  "skill_id": "ovos-skill-personal.openvoiceos",
+  "source": "https://github.com/OpenVoiceOS/ovos-skill-personal",
+  "name": "Assistentens bakgrunn",
+  "description": "Lær assistentens historie og personlighet. Spør om stemmeassistentens «fødsel» og foreldre, og få en smakebit av fellesskapet som står bak denne kunstige intelligensen med åpen kildekode.",
+  "examples": [
+    "Når ble du skapt?",
+    "Hva er du?",
+    "Hvor er du født?",
+    "Hvem har laget deg?"
+  ],
+  "tags": [
+    "personlighet",
+    "persona"
+  ]
+}
